@@ -7,7 +7,7 @@ pipeline:
       parameters:
         componentName: "Raw Barista reviews"
         database: "[Environment Default]"
-        schema: "CUSTOMER_DATA"
+        schema: "[Environment Default]"
         targetTable: "STG_BARISTA_REVIEWS"
         columnNames:
         - "name"
